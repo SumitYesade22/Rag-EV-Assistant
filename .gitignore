@@ -1,0 +1,8 @@
+.env
+myenv/
+.vscode/
+__pycache__/
+*.py[cod]
+storage/
+vectorstore/
+doc_store.json
